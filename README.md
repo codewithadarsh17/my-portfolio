@@ -1,5 +1,8 @@
 # my-portfolio
-- I used HTML to create the structure and tailwind CSS for styling.
-- website has a small description about me and my interests.
-- i learned basics of HTML and how to use tailwind aswell
-- its a one page display informative website
+-This is my first personal portfolio website built from scratch to share about me and my interests
+
+#Built With
+- i used HTML for the main structure and clean layout for the website
+- i used Tailwind CSS for styling the website 
+#What I Learned
+- through this project, I learned the basics of HTML and how to use tailwind CSS to style a webpage cleanly.

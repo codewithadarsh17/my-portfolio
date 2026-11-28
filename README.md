@@ -1,4 +1,3 @@
 # my-portfolio
-- its my first time developing a website
-- i used html to create the structure and tailwind css for styling.
-- a bit about me
+- I used html to create the structure and tailwind CSS for styling.
+- website has a small description about me and my interests.
